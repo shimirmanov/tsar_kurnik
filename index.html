@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Царь Курник — Русские Кушанья</title>
+  <style>
+    /* Шрифт для заголовков: Izhitsa */
+    @font-face {
+      font-family: 'Izhitsa';
+      src: url('Izhitsa/Izhitsa.woff') format('woff'),
+           url('Izhitsa/Izhitsa.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    /* Наборный шрифт: Dudka */
+    @font-face {
+      font-family: 'Dudka';
+      src: url('dudka/Dudka Regular.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #fabf70;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      color: #de5b23;
+      font-family: 'Dudka', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      padding: 36px 20px 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Круглый логотип на терракотовом фоне */
+    .avatar {
+      width: 185px;
+      height: 185px;
+      background: #de5b23;
+      border: 4px solid #fff2e1;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 26px rgba(222, 91, 35, 0.25);
+      margin-bottom: 20px;
+      padding: 10px;
+      overflow: hidden;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Главный заголовок — Izhitsa */
+    h1 {
+      font-family: 'Izhitsa', 'Times New Roman', serif;
+      font-size: 36px;
+      font-weight: normal;
+      color: #de5b23;
+      text-align: center;
+      margin-bottom: 4px;
+      letter-spacing: 0.5px;
+      text-shadow: 0 1px 0 #fff2e1;
+    }
+
+    /* Подзаголовок — наборный шрифт Dudka */
+    .subtitle {
+      font-family: 'Dudka', sans-serif;
+      font-size: 19px;
+      color: #de5b23;
+      text-align: center;
+      margin-bottom: 28px;
+      opacity: 0.92;
+    }
+
+    /* Список из 5 карточек-ссылок */
+    .links-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .link-card {
+      background: #fff2e1;
+      border: 2px solid #de5b23;
+      border-radius: 18px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: #de5b23;
+      box-shadow: 0 6px 16px rgba(222, 91, 35, 0.16);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .link-card:active {
+      transform: scale(0.98);
+      background-color: #fabf70;
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      background: #fabf70;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 15px;
+      flex-shrink: 0;
+      color: #de5b23;
+    }
+
+    .card-text {
+      flex-grow: 1;
+    }
+
+    /* Заголовки кнопок — Izhitsa */
+    .card-title {
+      font-family: 'Izhitsa', 'Times New Roman', serif;
+      font-size: 21px;
+      font-weight: normal;
+      line-height: 1.2;
+      margin-bottom: 3px;
+      color: #de5b23;
+    }
+
+    /* Описания под заголовками — наборный шрифт Dudka */
+    .card-desc {
+      font-family: 'Dudka', sans-serif;
+      font-size: 14px;
+      color: #de5b23;
+      opacity: 0.88;
+      line-height: 1.25;
+    }
+
+    .card-arrow {
+      color: #de5b23;
+      margin-left: 10px;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Логотип -->
+    <div class="avatar">
+      <img src="logo.png" alt="Царь Курник">
+    </div>
+
+    <h1>Царь Курник</h1>
+    <div class="subtitle">Русские Кушанья</div>
+
+    <!-- 5 карточек со ссылками -->
+    <div class="links-list">
+
+      <!-- 1. Сайт -->
+      <a id="link-site" href="#" class="link-card" target="_blank">
+        <div class="card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <div class="card-text">
+          <div class="card-title">Наш сайт</div>
+          <div class="card-desc">Меню, акции и заказ онлайн</div>
+        </div>
+        <div class="card-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </a>
+
+      <!-- 2. Скачивание приложения -->
+      <a id="link-app" href="#" class="link-card" target="_blank">
+        <div class="card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 7v6"/><polyline points="9 11 12 14 15 11"/>
+          </svg>
+        </div>
+        <div class="card-text">
+          <div class="card-title">Скачать приложение</div>
+          <div class="card-desc">Удобный заказ и бонусы в телефоне</div>
+        </div>
+        <div class="card-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </a>
+
+      <!-- 3. Телеграм-канал -->
+      <a id="link-tg" href="#" class="link-card" target="_blank">
+        <div class="card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+          </svg>
+        </div>
+        <div class="card-text">
+          <div class="card-title">Наш Телеграм-канал</div>
+          <div class="card-desc">Новости, новинки и закрытые акции</div>
+        </div>
+        <div class="card-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </a>
+
+      <!-- 4. Группа ВКонтакте -->
+      <a id="link-vk" href="#" class="link-card" target="_blank">
+        <div class="card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </div>
+        <div class="card-text">
+          <div class="card-title">Наша группа ВКонтакте</div>
+          <div class="card-desc">Общение, конкурсы и свежие новости</div>
+        </div>
+        <div class="card-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </a>
+
+      <!-- 5. Отзыв на Яндекс Картах -->
+      <a id="link-ymaps" href="#" class="link-card" target="_blank">
+        <div class="card-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+        </div>
+        <div class="card-text">
+          <div class="card-title">Оставить отзыв на Яндекс Картах</div>
+          <div class="card-desc">Поделитесь впечатлениями о наших кушаньях</div>
+        </div>
+        <div class="card-arrow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </div>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- Скрипт подстановки точных ссылок -->
+  <script>
+    const p = 'https://';
+    // Впишите ниже адреса вашего сайта и приложения вместо заглушек:
+    document.getElementById('link-site').href  = p + 'example.com';
+    document.getElementById('link-app').href   = p + 'example.com';
+
+    // Ваши точные ссылки (Телеграм, ВК, Яндекс Карты):
+    document.getElementById('link-tg').href    = p + 't.me/' + 'tsar_kurnik';
+    document.getElementById('link-vk').href    = p + 'vk.ru/' + 'tsar_kurn1k';
+    document.getElementById('link-ymaps').href = p + 'yandex.ru/maps/-/' + 'CXTmnNLl';
+  </script>
+
+</body>
+</html>
